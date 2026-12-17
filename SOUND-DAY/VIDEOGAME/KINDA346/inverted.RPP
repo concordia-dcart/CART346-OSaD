@@ -1,0 +1,895 @@
+<REAPER_PROJECT 0.1 "7.80/macOS-arm64" 1790289213 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 1 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48 0
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3199 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 2.5
+  ZOOM 62.81649825597097 0 0
+  VZOOMEX 6 40
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_PATTERN ""
+  RENDER_FMT 0 2 0
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 10
+  SELECTION2 0 10
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 1 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 0.54156767745055 -0.512 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_TRACKID {649B13BE-9EB0-674C-91AE-944004720127}
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {076DC9FB-5430-6C40-BC03-020C72BFEA24}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {80400A3F-AE95-DB4D-B2E9-E5067B77BE74}
+    ACT 1 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1 0
+  RULERLANE 2 8 "" 0 -1 0
+  <PROJBAY
+  >
+  <TRACK {8A42B672-FD1D-3B4B-AEEB-A96E49FA51DC}
+    NAME "New Recording 16"
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.27070889955136 -0.728 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {8A42B672-FD1D-3B4B-AEEB-A96E49FA51DC}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <VOLENV2
+      EGUID {61DA548C-C5C3-CC4F-8A24-A6B008BF579E}
+      ACT 1 -1
+      VIS 1 1 1
+      LANEHEIGHT 0 0
+      ARM 1
+      DEFSHAPE 0 -1 -1
+      VOLTYPE 1
+      PT 0 0.30798531 0
+      PT 0.000001 0.30798531 0
+      PT 1.9995 1.04683772 0
+      PT 2 0.35943455 0
+      PT 3.109273 0.21307377 0
+      PT 5 1.79990154 0
+      PT 5.0005 0.34218097 0
+      PT 5.9995 0.21312709 0
+      PT 6.9995 0.49603861 0
+      PT 7 0.35943455 0
+      PT 8.109273 0.21307377 0
+      PT 9.5 0.22908677 0
+      PT 10.0005 2 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 3.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 2 0 0 2 0 1 1
+      FADEOUT 1.1 0.01 1.5 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1440364B-BE69-2F49-BD38-BE342D751754}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D74DA3AB-B81C-5442-954D-5F0D4C8FACF3}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 2
+      SNAPOFFS 0
+      LENGTH 3
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 1.5 1 1 0 0
+      FADEOUT 1.1 0 0.109273 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CBBABB3A-5FB6-BA44-83B1-2AA2C48195E5}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 3.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {95DECECD-EB5F-8340-B6AF-9A02B37F5FC4}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 3.5
+      SNAPOFFS 0
+      LENGTH 1.39072747905299
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 2 0 0 2 0 1 1
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F2E632BC-FC75-8E41-B8ED-2928E5018B6E}
+      IID 13
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3ED01993-2209-FF46-8F15-70DDFA2D284E}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 4.890727
+      SNAPOFFS 0
+      LENGTH 5.109273
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 0.109273 1 1 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5EFFBF5F-8A9B-FE4D-9B21-7AE37424E994}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 3.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1EFF13FC-8FB5-8F4F-91FC-FB7A9203572C}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 7
+      SNAPOFFS 0
+      LENGTH 3
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1.1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F4E98376-1684-6541-8093-A66E3CF06696}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 3.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {820AABE9-4B0B-8249-9A7D-1CCAB8A3D593}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+  >
+  <TRACK {8CE5C078-6C38-3B45-A33F-C93DE21BEA9F}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.46695413065612 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 1
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {8CE5C078-6C38-3B45-A33F-C93DE21BEA9F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <VOLENV2
+      EGUID {B0A87EAC-E874-9244-969E-955CA706B1CD}
+      ACT 1 -1
+      VIS 1 1 1
+      LANEHEIGHT 0 0
+      ARM 0
+      DEFSHAPE 0 -1 -1
+      VOLTYPE 1
+      PT 0 1.45723635 0
+      PT 0.000001 1.45723635 0
+      PT 0.390727 1.45723635 0
+      PT 0.9995 1.01781684 0
+      PT 1 0.63997487 0
+      PT 2.0005 0.56735804 0
+      PT 2.4995 0.36537841 0
+      PT 2.5 0.63997487 0
+      PT 3.4995 0.56783904 0
+      PT 3.5005 0.35611044 0
+      PT 3.9995 0.64001278 0
+      PT 5.0005 0.64072727 0
+      PT 5.4995 1.09295604 0
+      PT 5.5 1.24700598 0
+      PT 5.87130853 1.79990154 0
+      PT 5.87180853 0.22491498 0
+      PT 5.98058153 0.21307377 0
+      PT 6 0.2188939 0
+      PT 6.0005 0.36223255 0
+      PT 6.12919147 0.21904535 0
+      PT 7.6224118 1.23910497 0
+      PT 7.9995 1.07060409 0
+      PT 8 1.23973247 0
+      PT 8.3770882 1.79990154 0
+      PT 8.3775882 0.77940221 0
+      PT 9.3775882 0.51231668 0
+      PT 10.3770882 2 0
+    >
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 5.62869146878616
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1.1 0.01 0.12869146878616 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {426C2505-E5AE-DC42-A22C-51CCAD9A6186}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 -0.05 1 -1
+      SOFFS 265.59327252094721
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1A0B2165-0A85-254B-B79E-A4D9693374F1}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 1
+      SNAPOFFS 0
+      LENGTH 1
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 0 0.01 0 0 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F11A253B-9790-164D-BE2F-940F880687DD}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 0.287462 -1
+      SOFFS 5.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {55A28C2F-B854-5046-B511-66ED19EC9C1D}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 2.5
+      SNAPOFFS 0
+      LENGTH 1
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DF9844DB-B159-9647-BC84-5393F2B9F0B1}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 5.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9B8DAC19-DAF3-054A-BA74-5A437A17B66E}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 5
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 4 0.01 6.15850034882153 1 1 1 1
+      FADEOUT 1 -5.52980888003537 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E249E632-0F6A-C944-B7E5-C2FEC5430FEC}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 3.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6F739285-6BC6-654C-9849-2BCE50A0273F}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 5.5
+      SNAPOFFS 0
+      LENGTH 0.62869146878616
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 0.12869146878616 1 1 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7A47A5DF-AD99-4444-9529-291686564EE6}
+      IID 28
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 5.87130853121384
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F622BE03-94B3-5949-8A50-3BDDC6F428F2}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 5.5
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0 1 1 0 0
+      FADEOUT 4 0.5 0 1 0 -1 -1
+      MUTE 0 0
+      SEL 0
+      IGUID {4D575166-5BE8-5742-83FD-3485067186DE}
+      IID 29
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 7.10927252094723
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {34B9685B-195C-BB46-A479-5BF8B8FFE010}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 6.12869146878616
+      SNAPOFFS 0
+      LENGTH 0.12130102940609
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1D3BFBC0-1A86-944F-BEA9-3843E3926DFF}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 5.73796398973337
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0E55FACD-3DB4-D34C-8C75-1EA39DA473E0}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 6.12869146878616
+      SNAPOFFS 0
+      LENGTH 0.12130102940609
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {075EC252-2CD9-0248-969D-9A409BCBCBB4}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 4.62869146878616
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3638711B-0CCE-1241-A3EB-1F9749C792CA}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 6.24999249819225
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {71763110-C9DB-644C-903E-2656FB1D9910}
+      IID 28
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 6
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B62399A8-0009-954B-8375-D38EBF239CBF}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 6.24999249819225
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 4 0.40384626925858 0 1 0 -1 -1
+      MUTE 0 0
+      SEL 0
+      IGUID {B9A05B7E-2D22-7240-8010-6644CEA18238}
+      IID 29
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 7.10927252094723
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A4DAE0A3-D92D-E546-AC43-A463A0CCE8A4}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 6.74999249819225
+      SNAPOFFS 0
+      LENGTH 0.25000750180775
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {4BFAA2E0-439C-3746-933A-D8A884E7B389}
+      IID 28
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 6.24999249819225
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {771EEF50-615B-B142-82C8-C3F4F04DAA9A}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 6.74999249819225
+      SNAPOFFS 0
+      LENGTH 0.25000750180775
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 4 0.24000750180775 0 1 0 -1 -1
+      MUTE 0 0
+      SEL 0
+      IGUID {996AE505-08C8-FF4F-B049-915ECC6CEEE7}
+      IID 29
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 7.35926501913948
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {19D07D01-957E-C847-B14A-9BF2B7E81D37}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 7
+      SNAPOFFS 0
+      LENGTH 0.12291180056061
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1E94FFB7-5587-3B48-AAED-F85E9A6E877F}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 5.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A5AF0913-771A-2047-AE15-73DF4D18ACB2}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 7
+      SNAPOFFS 0
+      LENGTH 0.12291180056061
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {47668CDF-7F66-244B-8210-60F6F2230084}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 6.60927252094723
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {75C23492-7212-414F-BB9E-45F2D204730F}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 7.12291180056061
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {739A5D68-FA3B-C148-963B-68751881462B}
+      IID 28
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 6
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0A81F431-AB7D-B54B-AD5B-C7505FEB6A8C}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 7.12291180056061
+      SNAPOFFS 0
+      LENGTH 0.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 4 0.5 0 1 0 -1 -1
+      MUTE 0 0
+      SEL 0
+      IGUID {F3AAB3A4-8AE3-F64F-956F-9E235F0F8BCB}
+      IID 29
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 7.10927252094723
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {51492408-A002-9A4B-BA8D-1A50297FF4FD}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 7.62291180056061
+      SNAPOFFS 0
+      LENGTH 2.37708819943939
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1.1 0 3.5 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {87D0788D-B0BE-F240-B245-05EE51220A84}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 6.12291180056061
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {24EE13CD-DFDC-B648-9C10-0456EE3459A3}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+    <ITEM
+      POSITION 8
+      SNAPOFFS 0
+      LENGTH 2
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 -2.62291180056061 -2.62291180056061 1 1 0 0
+      FADEOUT 4 0 6.15850034882153 1 1 -1 -1
+      MUTE 0 0
+      SEL 0
+      IGUID {DFCE73AE-9415-4F45-B5DF-8CE4C2C9F0E8}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 7.23218432150784
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {08A6E7EA-0A98-0241-AEAF-15CEA519A99A}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+  >
+  <TRACK {845DD91A-6D81-6F4D-9380-1BF833733650}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 0.24280703858077 1 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 1
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {845DD91A-6D81-6F4D-9380-1BF833733650}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <VOLENV2
+      EGUID {CBB22C9A-98CF-764C-813A-F943F2CBA16D}
+      ACT 1 -1
+      VIS 1 1 1
+      LANEHEIGHT 0 0
+      ARM 0
+      DEFSHAPE 0 -1 -1
+      VOLTYPE 1
+      PT 0 1 0
+      PT 2.9995 1 0
+      PT 3 0.64036994 0
+      PT 4 1.79990154 0
+      PT 4.0005 0.22491498 0
+      PT 4.109273 0.21307377 0
+      PT 6 1.79990154 0
+      PT 6 0.40738028 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 8
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 5.1 0 0 5.1 0 0 0
+      FADEOUT 1.1 0 6 5.1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3C409C62-D6DB-4843-AE42-31431CAD19EF}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {438F6690-113D-D24E-8EFF-FA9A401E956F}
+      <SOURCE SECTION
+        LENGTH 6
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE VIDEO
+          FLIP 0 1
+          FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+        >
+      >
+    >
+    <ITEM
+      POSITION 2
+      SNAPOFFS 0
+      LENGTH 8
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 2.5 1 1 0 0
+      FADEOUT 1 4.5 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E9CC1C4D-8E75-D34C-AA45-B4BC57F7787A}
+      IID 10
+      NAME "New Recording 16.m4a"
+      VOLPAN 1 0 1 -1
+      SOFFS 2.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {71F5A0D4-8CC2-2B44-94D8-155BFC1914F6}
+      <SOURCE VIDEO
+        FLIP 0 1
+        FILE "/Users/poopshitter705/Library/Containers/com.apple.VoiceMemos/Data/tmp/.com.apple.uikit.itemprovider.temporary.jiDeFA/New Recording 16.m4a"
+      >
+    >
+  >
+>
